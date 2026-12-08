@@ -1,0 +1,24 @@
+{
+  "name": "ottocalls",
+  "version": "1.0.0",
+  "description": "Have Otto phone businesses for you: restaurant bookings, appointments, cancellations, refunds, billing disputes and long holds with airlines or the IRS. Fixed price per call, and you're only charged if Otto gets it done.",
+  "author": {
+    "name": "OttoCalls",
+    "email": "help@ottocalls.co",
+    "url": "https://ottocalls.co"
+  },
+  "homepage": "https://ottocalls.co/claude",
+  "repository": "https://github.com/rishabt/ottocalls-plugin",
+  "license": "MIT",
+  "keywords": [
+    "phone",
+    "calls",
+    "bookings",
+    "cancellations",
+    "refunds",
+    "customer-service",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://ottocalls.co/privacy",
+  "icon": ".claude-plugin/icon.png"
+}

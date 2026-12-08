@@ -1,0 +1,6 @@
+{
+  "ottocalls": {
+    "type": "http",
+    "url": "https://ottocalls.co/mcp"
+  }
+}

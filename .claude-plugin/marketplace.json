@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ottocalls",
+  "description": "OttoCalls for Claude: Otto phones businesses for you.",
+  "owner": { "name": "OttoCalls", "email": "help@ottocalls.co" },
+  "plugins": [
+    {
+      "name": "ottocalls",
+      "description": "Have Otto phone businesses for you: restaurant bookings, appointments, cancellations, refunds, billing disputes and long holds with airlines or the IRS. Fixed price per call, and you're only charged if Otto gets it done.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://ottocalls.co/claude"
+    }
+  ]
+}
