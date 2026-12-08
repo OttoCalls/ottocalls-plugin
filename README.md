@@ -13,7 +13,7 @@ show you the price and payment link, then follow the call and pass on any questi
 ## Install (Claude Code)
 
 ```
-/plugin marketplace add rishabt/ottocalls-plugin
+/plugin marketplace add OttoCalls/ottocalls-plugin
 /plugin install ottocalls@ottocalls
 ```
 
