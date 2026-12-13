@@ -33,6 +33,11 @@ shown before paying, and the user is only charged if Otto gets it done.
   reply with `answer_question` right away. Otto waits about 2 minutes.
 - When it's done, share the outcome and any confirmation number. If Otto
   couldn't do it, say why and that nothing was charged.
+- If the business will call the user back instead (Otto books a callback when
+  the wait is too long), tell the user to expect the call on their mobile, with
+  any time or reference Otto got. Nothing was charged.
+- If `get_call` says the payment link expired, nothing was charged and no call
+  was made. Offer to order it again with `make_call`.
 
 ## Limits
 Only calls to businesses. No private individuals, emergency services,
