@@ -34,4 +34,4 @@ Setup steps: https://ottocalls.co/claude
 Prices: quick calls $5, customer-service calls $14, long-hold companies (airlines, IRS, insurers) $29.
 Customers need a US or Canadian mobile. Otto only calls businesses.
 
-[Terms](https://ottocalls.co/terms) · [Privacy](https://ottocalls.co/privacy) · help@ottocalls.co
+[Terms](https://ottocalls.co/terms) · [Privacy](https://ottocalls.co/privacy) · [Security and data](https://ottocalls.co/security) (for IT admins) · help@ottocalls.co
