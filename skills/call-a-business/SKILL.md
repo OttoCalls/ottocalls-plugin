@@ -5,7 +5,8 @@ description: Use when the user wants a phone call made to a business on their be
 
 # Call a business with OttoCalls
 
-Otto is an AI that phones businesses for the user. Each call has a fixed price
+Otto is an AI that phones businesses for the user, and he opens every call by
+saying he's an AI assistant calling for them and that the call is recorded. Each call has a fixed price
 shown before paying, and the user is only charged if Otto gets it done.
 
 ## Before calling make_call
