@@ -6,6 +6,9 @@ Have Otto phone businesses for you: restaurant bookings, appointments, cancellat
 billing disputes and long holds with airlines or the IRS. Fixed price per call, and you're only
 charged if Otto gets it done.
 
+Otto is an AI voice agent, and he says so: every call opens with him saying he's an AI assistant
+calling for you.
+
 OttoCalls is a remote MCP server. Any AI app that supports remote MCP servers can use it:
 
 ```
@@ -114,7 +117,7 @@ Ask your assistant, for example:
 
 1. You tell your assistant what you need. It collects what Otto needs, plus your email and US or Canadian mobile, and asks you to confirm you're the account holder (or authorized by them).
 2. It shows you the exact price and a secure Stripe payment link. Your card is authorized, not charged.
-3. Otto calls the business, waits on hold and talks to the person who answers. If the business asks something only you know, your assistant passes on your answer, and Otto may also call your mobile to ask.
+3. Otto calls the business, waits on hold and talks to the person who answers. He opens every call by saying he's an AI assistant calling for you, and that the call is recorded. If the business asks something only you know, your assistant passes on your answer, and Otto may also call your mobile to ask.
 4. You get the result in your assistant and by email. You're charged only if Otto gets it done.
 
 Prices: quick calls $5, customer-service calls $14, long-hold companies (airlines, IRS, insurers) $29.
