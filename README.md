@@ -24,7 +24,9 @@ This repo is also the **Claude Code plugin**, which adds a skill that helps Clau
 
 ### Claude (web, desktop and mobile)
 
-Settings → Connectors → **Add custom connector**. Name it OttoCalls and paste `https://ottocalls.co/mcp`.
+OttoCalls is in Claude's connector directory: [add OttoCalls in Claude](https://claude.ai/plugins/id/plugin_01XfMjEyexcXNEHf9tsLyK9T).
+
+Or add it yourself: Settings → Connectors → **Add custom connector**. Name it OttoCalls and paste `https://ottocalls.co/mcp`.
 Available on Claude plans that support custom connectors. Step by step: https://ottocalls.co/claude
 
 ### Claude Code
