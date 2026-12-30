@@ -3,8 +3,8 @@
 # OttoCalls for AI assistants
 
 Have Otto phone businesses for you: restaurant bookings, appointments, cancellations, refunds,
-billing disputes and long holds with airlines or the IRS. Fixed price per call, and you're only
-charged if Otto gets it done.
+billing disputes and long holds with airlines or the IRS. Fixed price per call, and you only pay
+for the result shown before you pay.
 
 Otto is an AI voice agent, and he says so: every call opens with him saying he's an AI assistant
 calling for you.
@@ -120,7 +120,7 @@ Ask your assistant, for example:
 1. You tell your assistant what you need. It collects what Otto needs, plus your email and US or Canadian mobile, and asks you to confirm you're the account holder (or authorized by them).
 2. It shows you the exact price and a secure Stripe payment link. Your card is authorized, not charged.
 3. Otto calls the business, waits on hold and talks to the person who answers. He opens every call by saying he's an AI assistant calling for you, and that the call is recorded. If the business asks something only you know, your assistant passes on your answer, and Otto may also call your mobile to ask.
-4. You get the result in your assistant and by email. You're charged only if Otto gets it done.
+4. You get the result in your assistant and by email. You're charged only if Otto gets the result shown before you paid (for some calls, a clear answer or a filed request counts). If he can't reach anyone who can help, you pay nothing.
 
 Prices: quick calls $5, customer-service calls $14, long-hold companies (airlines, IRS, insurers) $29.
 Customers need a US or Canadian mobile. Otto only calls businesses, never private people or emergency services.
